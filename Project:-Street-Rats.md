@@ -1,7 +1,7 @@
 # Street Rats
 ![Start Screen](https://github.com/JimmyWorks/Unity3D-Games-Project-Archive/blob/master/StreetRats/Media/Start.png)
 
-Target Platform: VR (Oculus Rift)
+Target Platform: VR (Oculus Rift) <br>
 Unity Version: 2018.2.17f1
 
 Inspired by SEGA's Wild Riders arcade game, this VR game features a first-person perspective of you behind the motorcycle.  With two stages, ride around town to the location of interest to complete the stage.  Mostly a proof of concept with minimal features.
